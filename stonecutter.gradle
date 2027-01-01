@@ -1,0 +1,9 @@
+plugins {
+    id 'dev.kikugie.stonecutter'
+    // build.gradle applies the one the version needs (remap only for the obfuscated 1.21.11)
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}" apply false
+    id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
+}
+
+// Active version of the shared sources: in git it must always be the vcsVersion of settings.gradle
+stonecutter.active '1.21.11'

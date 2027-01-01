@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.teoe.tweaks.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "client": [
+    "GameRendererMixin",
+    "GuiRendererMixin",
+    "accessor.GameRendererAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

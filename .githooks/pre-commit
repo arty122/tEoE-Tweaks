@@ -1,0 +1,15 @@
+#!/bin/sh
+# In git the active Stonecutter version must be the vcsVersion of settings.gradle: with another one active,
+# the //? if blocks of the shared sources are in the state of that version.
+# Enable once per clone: git config core.hooksPath .githooks
+vcs=$(sed -n "s/^[[:space:]]*vcsVersion = '\([^']*\)'.*/\1/p" settings.gradle)
+active=$(git show :stonecutter.gradle 2>/dev/null | sed -n "s/^stonecutter\.active '\([^']*\)'.*/\1/p")
+if [ -z "$vcs" ] || [ -z "$active" ]; then
+	echo "pre-commit: vcsVersion not found in settings.gradle, or stonecutter.active not found in stonecutter.gradle" >&2
+	exit 1
+fi
+if [ "$active" != "$vcs" ]; then
+	echo "pre-commit: the active Stonecutter version is $active, in git it must be $vcs." >&2
+	echo "Run: ./gradlew \"Reset active project\" (then git add the changed files)" >&2
+	exit 1
+fi

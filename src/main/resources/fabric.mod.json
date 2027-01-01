@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "teoe_tweaks",
+  "version": "${version}",
+  "name": "tEoE Tweaks",
+  "description": "Meteor Client addon: nether portal pins and stash finder for tEoE Map, shulker kit counter.",
+  "authors": [
+    "artyAAZZ"
+  ],
+  "contact": {
+    "homepage": "https://github.com/arty122/tEoE-Tweaks",
+    "sources": "https://github.com/arty122/tEoE-Tweaks",
+    "issues": "https://github.com/arty122/tEoE-Tweaks/issues"
+  },
+  "license": "Apache-2.0",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.teoe.tweaks.TeoeTweaks"
+    ],
+    "teoe_map": [
+      "com.teoe.tweaks.teoe.TeoePlugin"
+    ]
+  },
+  "mixins": [
+    "teoe_tweaks.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "255,215,0",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=${java_version}",
+    "minecraft": "${minecraft_dependency}",
+    "meteor-client": "*"
+  },
+  "suggests": {
+    "teoe_map": ">=3.0.0"
+  }
+}

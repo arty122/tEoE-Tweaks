@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+bin/
+
+# Run / local
+run/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI instructions and work packages, local only (as in tEoE)
+/CLAUDE.md
+/docs/
+
+# Git hooks: this one is local only
+/.githooks/commit-msg
