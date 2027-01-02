@@ -25,7 +25,7 @@ You also need, for the same Minecraft version:
 
 - [Fabric Loader](https://fabricmc.net/use/installer/)
 - [Meteor Client](https://meteorclient.com)
-- [tEoE Map](https://github.com/arty122/tEoE/releases) 3.0.0 or newer, with Fabric API: optional, only for the two modules
+- [tEoE Map](https://github.com/arty122/tEoE/releases) 3.0.0 or newer, with Fabric API.
 
 ## Modules
 
